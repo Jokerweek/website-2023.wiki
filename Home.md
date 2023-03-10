@@ -10,8 +10,15 @@
 
 ## Gebruikte technologieën
 - T3 stack
-  - NextJs
-  - Tailwind
+  - [NextJs](https://nextjs.org/)
+    - Snel
+    - Afbeelding optimalisatie
+    - Router ingebouwd  
+  - [Tailwind](https://tailwindcss.com/)
+    - Gebruiksvriendelijker dan css
+    - Geen classNames uitvinden
+- [Material UI (MUI)](https://mui.com/)
+  - Gemakkelijk icoontjes / knoppen implementeren
 
 # Start
 ## Basis op je computer

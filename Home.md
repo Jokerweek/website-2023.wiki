@@ -1,5 +1,5 @@
 # Algemeen
-[Technische hulp](##technische-hulp)
+[Technische hulp](#technische-hulp)
 ## Doel van dit project
 - Gebruik maken van Github om de Jokerweek website te 
 - Gestandaardiseerde Jokerweek website doorheen de jaren
